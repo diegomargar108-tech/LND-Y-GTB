@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla Básica sobre la subida de IRPF e IVA</title>
+  <style>
+    body {
+      font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+
+    table {
+      width: 100%;
+      max-width: 900px;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      text-align: center;
+      color: #4f6272;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+      border: 1px solid #a8c6df;
+      padding: 12px 10px;
+      vertical-align: middle;
+    }
+
+    /* Cabecera principal azul oscuro */
+    .titulo-principal {
+      background-color: #164e87;
+      color: #ffffff;
+      font-size: 1.35rem;
+      font-weight: normal;
+      letter-spacing: 0.5px;
+      padding: 14px;
+    }
+
+    /* Encabezados de columnas */
+    .encabezado-columna {
+      color: #164e87;
+      font-size: 1.15rem;
+      font-weight: normal;
+    }
+
+    .subtitulo-irpf {
+      display: block;
+      font-size: 0.75rem;
+      color: #3a6ea5;
+      margin-top: 2px;
+    }
+
+    .sub-iva {
+      color: #164e87;
+      font-size: 0.95rem;
+      font-weight: normal;
+      padding: 8px;
+    }
+
+    /* Filas de datos */
+    .periodo {
+      color: #3b5978;
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .dato {
+      font-size: 1.05rem;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="6" class="titulo-principal">TABLA BÁSICA SOBRE LA SUBIDA DE IRPF E IVA</th>
+      </tr>
+      <tr>
+        <th rowspan="2" class="encabezado-columna">PERIODO</th>
+        <th rowspan="2" class="encabezado-columna">IRPF</th>
+        <th rowspan="2" class="encabezado-columna">
+          IRPF REDUCIDO
+          <span class="subtitulo-irpf">(durante los 3 primeros<br>años de actividad)</span>
+        </th>
+        <th colspan="3" class="encabezado-columna">IVA</th>
+      </tr>
+      <tr>
+        <th class="sub-iva">GENERAL</th>
+        <th class="sub-iva">REDUCIDO</th>
+        <th class="sub-iva">SUPERREDUCIDO</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="periodo">Hasta el<br>31/08/12</td>
+        <td class="dato">15%</td>
+        <td class="dato">7%</td>
+        <td class="dato">18%</td>
+        <td class="dato">8%</td>
+        <td class="dato">4%</td>
+      </tr>
+      <tr>
+        <td class="periodo">Del 01/09/2012<br>al 31/12/2013</td>
+        <td class="dato">21%</td>
+        <td class="dato">9%</td>
+        <td class="dato">21%</td>
+        <td class="dato">10%</td>
+        <td class="dato">4%</td>
+      </tr>
+      <tr>
+        <td class="periodo">A partir del<br>01/01/2014</td>
+        <td class="dato">19%</td>
+        <td class="dato">9%</td>
+        <td class="dato">X</td>
+        <td class="dato">X</td>
+        <td class="dato">X</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
