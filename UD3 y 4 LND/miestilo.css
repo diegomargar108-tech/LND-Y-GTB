@@ -1,0 +1,28 @@
+ .texto-verde {
+            color: green;
+        }
+
+        .campo-gris-azul {
+            background-color: #d3d3d3;
+            color: blue;
+        }
+
+        .campo-precio {
+            background-color: red;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .borde-descuento {
+            border: 5px dashed green;
+        }
+
+        legend {
+            color: blueviolet;
+        }
+
+        label {
+            color: blue;
+            text-decoration: underline;
+        }
